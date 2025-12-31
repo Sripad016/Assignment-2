@@ -1,0 +1,39 @@
+/* 4. Identify and correct the errors in the following CSS code:
+    p {
+    font-size: 16;
+    color: #333
+    margin-top 10px;
+    }
+     This code contains syntax errors,
+     1. In the font-size the measuring unit is missing that is either px, rem or em
+     2. Every css property should end with a semi-colon but for the color semicolon is missing.
+     3. CSS syntax always requires a property : value, in the margin-top colon is missing which causes an syntax error. 
+     
+     Correct formatted code is ,
+     p{
+     font-size : 16px;
+     color : #333;
+     margin-top : 10px
+     } */
+
+/* 5. Write CSS rules to style all <h2> elements inside a <section> with a blue
+color and center alignment. */
+section h2 {
+  color: blue;
+  text-align: center;
+}
+/* This rule is called css descendant selector, which selects all h2 element inside the section tag at any level*/
+
+/* 8. Write a CSS rule to set a background image for a <div> with the class
+.banner, ensuring the image covers the entire area without repeating.
+ */
+.banner {
+  width: 500px;
+  height: 500px;
+  border: 1px solid black;
+  margin: 10px auto;
+  background-image: url("assets/images/nature.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
